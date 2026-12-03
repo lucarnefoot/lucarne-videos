@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/zidane/lucarne_doc_zidane.mp4",
+ "segments": [
+  [
+   0.0,
+   36.5
+  ]
+ ],
+ "texte": "[softly] Berlin. 9 juillet 2006. Finale de la Coupe du monde. Cent dixième minute.\nLa France et l'Italie sont à égalité, un partout. Le capitaine français joue le dernier match de sa carrière.\nUn défenseur italien lui dit quelque chose. Il fait quelques pas. Il se retourne.\n[pause] Et il lui met un coup de tête en pleine poitrine.\nCarton rouge. Il passe à côté du trophée sans le regarder, et il disparaît dans le tunnel.\nLe plus grand joueur français de sa génération finit sa carrière comme ça.\n[excited] Pour comprendre ce geste, il faut revenir à Marseille. Voici l'histoire de Zinédine Zidane.",
+ "choc": [
+  "SON DERNIER MATCH",
+  "LE COUP DE TÊTE"
+ ],
+ "accroche": [
+  "9 juillet 2006, Berlin",
+  "ZIDANE",
+  "son dernier match"
+ ],
+ "choc_x": 0.2,
+ "sortie": "extraits/s3/lucarne_extrait_zidane_berlin.mp4",
+ "marge_fin": 5.5
+}

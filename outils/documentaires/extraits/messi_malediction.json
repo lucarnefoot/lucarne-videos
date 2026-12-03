@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/messi/lucarne_doc_messi.mp4",
+ "segments": [
+  [
+   290.8,
+   345.8
+  ]
+ ],
+ "texte": "En Argentine, beaucoup lui reprochent d'être parti trop jeune. On dit qu'il est catalan. Qu'il ne chante pas l'hymne. Qu'il joue pour Barcelone, pas pour son pays.\nEt sur le terrain, les finales se perdent les unes après les autres.\n2007, Copa América : perdue contre le Brésil.\n[nervous] 2014, la Coupe du monde, au Maracanã. Finale contre l'Allemagne. Cent treizième minute… but de Mario Götze. Messi passe à côté du trophée, à quelques mètres.\n2015, Copa América : perdue aux tirs au but contre le Chili.\n2016, encore le Chili, encore les tirs au but. Et cette fois, Messi rate le sien.\n[softly] Après le match, il pleure dans le vestiaire. Puis il annonce : « Pour moi, la sélection, c'est fini. »\nQuatre finales. Quatre défaites. À vingt-neuf ans, il abandonne.\nLe pays entier le supplie de revenir.\n[pause] Quelques semaines plus tard… il revient.",
+ "choc": [
+  "4 FINALES",
+  "4 DÉFAITES"
+ ],
+ "accroche": [
+  "Lionel Messi, 2007-2016",
+  "LA MALÉDICTION",
+  "en Argentine"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s3/lucarne_extrait_messi_malediction.mp4",
+ "marge_fin": 0.6
+}

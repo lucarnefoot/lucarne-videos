@@ -1,0 +1,7 @@
+{"titre": "SPÉCIAL ZIDANE", "questions": [
+ {"q": ["Zidane a gagné", "le Ballon d'Or 1998"], "rappel": "Zidane, Ballon d'Or 1998 ?", "rep": "VRAI",
+  "detail": ["L'année de ses 2 têtes", "en finale contre le Brésil", "France 3-0 Brésil"]},
+ {"q": ["Comme joueur, il a gagné", "la Ligue des champions", "avec la Juventus"], "rappel": "Zidane, LDC avec la Juve ?", "rep": "FAUX",
+  "detail": ["2 finales perdues avec la Juve", "en 1997 et en 1998", "Gagnée avec le Real en 2002"]},
+ {"q": ["Entraîneur du Real, il a gagné", "3 Ligues des champions", "de suite"], "rappel": "3 LDC de suite ?", "rep": "VRAI",
+  "detail": ["2016 · 2017 · 2018", "Aucun entraîneur", "ne l'avait fait avant lui"]}]}

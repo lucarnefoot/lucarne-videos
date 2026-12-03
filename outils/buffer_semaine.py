@@ -40,6 +40,7 @@ for p in plan:
         else:
             meta = {"youtube": {"title": p["titre"], "categoryId": "17", "privacy": "public", "madeForKids": False, "isAiGenerated": True,
                                 "notifySubscribers": True, "embeddable": True, "license": "youtube"}}; texte = p["yt"]
+            if p.get("type") == "long": meta["youtube"]["type"] = "regularVideo"
         inp = {"channelId": CANAUX[svc], "text": texte, "assets": [{"video": video}], "metadata": meta, "dueAt": p["dueAt"],
                "mode": "customScheduled", "schedulingType": "automatic", "needsApproval": False, "aiAssisted": True}
         if essai: print("ESSAI", p["cle"], svc, p["dueAt"], len(texte), "car."); continue

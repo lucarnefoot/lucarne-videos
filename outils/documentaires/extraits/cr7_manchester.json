@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/cr7/lucarne_doc_cr7.mp4",
+ "segments": [
+  [
+   148.8,
+   206.6
+  ]
+ ],
+ "texte": "Ferguson lui donne le numéro sept. Celui de George Best, d'Eric Cantona, de David Beckham. Il a dix-huit ans.\nAu début, il en fait trop. Trop de passements de jambes, trop de chutes. Les Anglais se moquent de ce jeune frimeur. Alors il travaille. Il reste après l'entraînement, il passe des heures à la salle de musculation, il répète les coups francs jusqu'à la nuit.\n[softly] En 2004, l'Euro se joue chez lui, au Portugal. Le Portugal va en finale. Et il la perd contre la Grèce. À dix-neuf ans, Cristiano pleure sur la pelouse de Lisbonne, devant tout son pays.\nL'année suivante, son père meurt, malade de l'alcool. Depuis, Cristiano ne boit jamais une goutte d'alcool.\n[excited] Puis tout explose. En 2008, il marque quarante-deux buts dans la saison. En finale de la Ligue des champions, à Moscou, contre Chelsea, il rate son tir au but. Il croit avoir tout perdu. Mais United gagne quand même. Il s'effondre sur la pelouse, en larmes. De joie, cette fois.\nQuelques mois plus tard, il reçoit son premier Ballon d'Or.",
+ "choc": [
+  "LE N°7",
+  "À 18 ANS"
+ ],
+ "accroche": [
+  "Cristiano Ronaldo, 2003",
+  "MANCHESTER",
+  "le jeune frimeur"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s4/lucarne_extrait_cr7_manchester.mp4",
+ "marge_fin": 0.6
+}

@@ -1,0 +1,43 @@
+{
+ "titre": "COUPE DU MONDE 1994",
+ "questions": [
+  {
+   "q": [
+    "La finale 1994",
+    "s'est jouée",
+    "aux tirs au but"
+   ],
+   "rappel": "Finale aux tirs au but ?",
+   "rep": "VRAI",
+   "detail": [
+    "Une première en finale",
+    "Brésil 0-0 Italie, 3 t.a.b. à 2"
+   ]
+  },
+  {
+   "q": [
+    "Un joueur a marqué",
+    "5 buts dans un seul match"
+   ],
+   "rappel": "5 buts en un match ?",
+   "rep": "VRAI",
+   "detail": [
+    "Oleg Salenko, Russie 6-1 Cameroun",
+    "Toujours le record du Mondial"
+   ]
+  },
+  {
+   "q": [
+    "Roger Milla a marqué",
+    "contre la Russie",
+    "à 38 ans"
+   ],
+   "rappel": "Milla buteur à 38 ans ?",
+   "rep": "FAUX",
+   "detail": [
+    "Il avait 42 ans",
+    "Plus vieux buteur du Mondial"
+   ]
+  }
+ ]
+}

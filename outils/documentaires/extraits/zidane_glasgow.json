@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/zidane/lucarne_doc_zidane.mp4",
+ "segments": [
+  [
+   229.0,
+   278.4
+  ]
+ ],
+ "texte": "En 2001, le Real Madrid l'achète pour environ soixante-quinze millions d'euros. C'est le transfert le plus cher de l'histoire.\nIl rejoint Luís Figo, Raúl, Roberto Carlos. Puis Ronaldo le Brésilien. On les appelle les Galactiques.\n[excited] Le 15 mai 2002, à Glasgow, le Real joue la finale de la Ligue des champions contre le Bayer Leverkusen. Un partout, juste avant la mi-temps.\nRoberto Carlos envoie un ballon haut, un peu au hasard. Zidane l'attend, au bord de la surface. Il frappe du pied gauche, en pleine volée.\n[pause] Le ballon file sous la barre.\nC'est peut-être le plus beau but de l'histoire des finales. Et il le marque de son mauvais pied.\n[softly] Deux semaines plus tard, juste avant la Coupe du monde en Corée, il se blesse à la cuisse. La France est éliminée au premier tour sans marquer un seul but.\nAprès l'Euro 2004, il quitte l'équipe de France.",
+ "choc": [
+  "LE PLUS BEAU BUT",
+  "DE SON MAUVAIS PIED"
+ ],
+ "accroche": [
+  "Glasgow, 15 mai 2002",
+  "LA VOLÉE",
+  "du pied gauche"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s3/lucarne_extrait_zidane_glasgow.mp4",
+ "marge_fin": 0.6
+}

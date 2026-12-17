@@ -1,0 +1,7 @@
+{"titre": "LES PLUS GROSSES SURPRISES", "questions": [
+ {"q": ["Le Danemark a gagné l'Euro 1992", "sans s'être qualifié", "sur le terrain"], "rappel": "Danemark 92, pas qualifié ?", "rep": "VRAI",
+  "detail": ["Repêché à la place", "de la Yougoslavie, exclue", "quelques jours avant"]},
+ {"q": ["La Grèce a battu la France", "en finale de l'Euro 2004"], "rappel": "Grèce-France en finale ?", "rep": "FAUX",
+  "detail": ["C'était en quart de finale", "En finale : Grèce 1-0 Portugal"]},
+ {"q": ["La Zambie a gagné la CAN 2012", "aux tirs au but", "contre la Côte d'Ivoire"], "rappel": "Zambie, CAN 2012 aux t.a.b. ?", "rep": "VRAI",
+  "detail": ["0-0, puis 8 tirs au but à 7", "à Libreville, au Gabon"]}]}

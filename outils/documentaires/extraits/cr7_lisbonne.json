@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/cr7/lucarne_doc_cr7.mp4",
+ "segments": [
+  [
+   86.6,
+   145.0
+  ]
+ ],
+ "texte": "En 1997, le Sporting Portugal le fait venir à l'essai. Il a douze ans. Le club dit oui.\n[softly] Alors Cristiano quitte son île. Seul. Sa famille reste à Madère, à une heure et demie d'avion.\nÀ Lisbonne, il vit dans le centre de formation avec des garçons plus âgés. À l'école, on se moque de son accent de Madère. Le soir, il appelle sa mère en pleurant.\nMais il ne rentre pas.\nÀ quinze ans, un nouveau choc. Les médecins détectent un problème au cœur : il bat beaucoup trop vite au repos. Sa carrière pourrait s'arrêter là.\nIl est opéré au laser. [pause] Quelques jours plus tard, il est de retour à l'entraînement.\nLe 7 octobre 2002, il joue son premier match de championnat avec les professionnels. Il marque deux buts. Il a dix-sept ans.\n[excited] Puis, le 6 août 2003, le Sporting inaugure son nouveau stade face à Manchester United. Ce soir-là, Ronaldo fait tourner en bourrique les défenseurs anglais. Dans l'avion du retour, les joueurs de United disent à leur entraîneur, Alex Ferguson : « Il faut le prendre. »\nUne semaine plus tard, c'est fait.",
+ "choc": [
+  "12 ANS, SEUL",
+  "LOIN DE CHEZ LUI"
+ ],
+ "accroche": [
+  "Cristiano Ronaldo, 1997",
+  "SEUL À LISBONNE",
+  "avant de devenir CR7"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s3/lucarne_extrait_cr7_lisbonne.mp4",
+ "marge_fin": 0.6
+}

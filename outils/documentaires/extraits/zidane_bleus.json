@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/zidane/lucarne_doc_zidane.mp4",
+ "segments": [
+  [
+   133.0,
+   168.6
+  ]
+ ],
+ "texte": "[excited] Le 17 août 1994, à Bordeaux, l'équipe de France joue contre la République tchèque. À l'heure de jeu, les Bleus perdent deux à zéro.\nAimé Jacquet fait entrer un jeune de vingt-deux ans pour ses débuts. Zidane.\nÀ la quatre-vingt-cinquième minute, il marque. Deux minutes plus tard, de la tête, il marque encore. Deux partout.\nToute la France découvre son nom ce soir-là.\nEn 1996, la Juventus de Turin l'achète. Dans le plus grand championnat du monde, il devient le patron du milieu de terrain. Il gagne deux fois le championnat d'Italie.\nMais il perd deux finales de Ligue des champions de suite. En 1997, puis en 1998.",
+ "choc": [
+  "DOUBLÉ",
+  "POUR SES DÉBUTS"
+ ],
+ "accroche": [
+  "17 août 1994, Bordeaux",
+  "ZIDANE",
+  "sa première fois en bleu"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s6/lucarne_extrait_zidane_bleus.mp4",
+ "marge_fin": 0.6
+}

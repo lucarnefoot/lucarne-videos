@@ -1,0 +1,8 @@
+{"titre": ["5 HISTOIRES DE FOOT", "IMPOSSIBLES"], "sous_titre": "Et pourtant, elles sont toutes vraies.",
+ "recits": [
+  {"fichier": "/mnt/project-files/lucarne/recits/lucarne_recit_danemark_1992.mp4", "chapitre": "LE DANEMARK", "annee": "Euro 1992"},
+  {"fichier": "/mnt/project-files/lucarne/recits/lucarne_recit_istanbul_2005.mp4", "chapitre": "ISTANBUL", "annee": "Ligue des champions 2005"},
+  {"fichier": "/mnt/project-files/lucarne/recits/lucarne_recit_drogba_2005.mp4", "chapitre": "DROGBA", "annee": "Octobre 2005"},
+  {"fichier": "/mnt/project-files/lucarne/recits/lucarne_recit_zambie_2012.mp4", "chapitre": "LA ZAMBIE", "annee": "CAN 2012"},
+  {"fichier": "/mnt/project-files/lucarne/recits/lucarne_recit_leicester_2016.mp4", "chapitre": "LEICESTER", "annee": "Premier League 2016"}],
+ "sortie": "compilations/lucarne_compil_5_histoires.mp4"}

@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/zidane/lucarne_doc_zidane.mp4",
+ "segments": [
+  [
+   352.8,
+   404.2
+  ]
+ ],
+ "texte": "Beaucoup pensaient que ce garçon timide ne serait jamais entraîneur.\nEn 2013, il devient l'adjoint de Carlo Ancelotti au Real Madrid. En janvier 2016, le club lui confie l'équipe première.\n[excited] Quatre mois plus tard, le Real gagne la Ligue des champions. En 2017, il la gagne encore. En 2018, encore.\nTrois Ligues des champions de suite. Aucun entraîneur ne l'avait jamais fait.\nEt quelques jours après la troisième, il démissionne. Il dit que l'équipe a besoin d'un autre discours.\nIl revient en 2019, gagne encore le championnat d'Espagne, puis repart en 2021.\n[softly] Ensuite, il attend. Pendant cinq ans, il refuse tous les grands clubs. Il n'a qu'une envie : l'équipe de France.\n[excited] À l'été 2026, après la Coupe du monde, Didier Deschamps s'en va. Son ancien coéquipier de 1998 lui laisse la place. Zinédine Zidane devient le sélectionneur des Bleus.",
+ "choc": [
+  "3 LIGUES DES CHAMPIONS",
+  "DE SUITE"
+ ],
+ "accroche": [
+  "Zinédine Zidane, 2016",
+  "LE BANC",
+  "personne n'y croyait"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s4/lucarne_extrait_zidane_banc.mp4",
+ "marge_fin": 0.6
+}

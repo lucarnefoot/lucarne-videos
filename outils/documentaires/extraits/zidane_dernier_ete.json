@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/zidane/lucarne_doc_zidane.mp4",
+ "segments": [
+  [
+   282.0,
+   348.6
+  ]
+ ],
+ "texte": "En 2005, les Bleus risquent de rater la Coupe du monde. Zidane annonce qu'il revient.\nLa France se qualifie. Il prévient : après le Mondial 2006, il arrête tout.\nAu début du tournoi, la France est lente. Les critiques disent qu'il est trop vieux.\n[excited] Puis, en huitième de finale, il marque contre l'Espagne. En quart de finale, contre le Brésil, il fait le match de sa vie : des roulettes, des contrôles, des passes impossibles. Et c'est sur son coup franc que Thierry Henry marque le seul but du match.\nEn demi-finale, il marque le penalty de la victoire contre le Portugal.\nLe 9 juillet 2006, à Berlin, la France retrouve l'Italie en finale. À la septième minute, il tire un penalty en pichenette. Le ballon touche la barre, rebondit derrière la ligne. Un à zéro.\nL'Italie égalise. Prolongation.\n[softly] Cent dixième minute. Marco Materazzi lui tire le maillot. Les deux hommes se parlent. Materazzi dit une phrase sur la sœur de Zidane.\n[pause] Coup de tête. Carton rouge.\nL'Italie gagne aux tirs au but. Zidane, lui, est élu meilleur joueur du tournoi.\nPlus tard, il dira qu'il s'excuse auprès des enfants qui l'ont vu faire. Mais qu'il ne regrette pas.",
+ "choc": [
+  "LE DERNIER",
+  "ÉTÉ"
+ ],
+ "accroche": [
+  "Zinédine Zidane, 2006",
+  "LE DERNIER ÉTÉ",
+  "avant le coup de tête"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s6/lucarne_extrait_zidane_dernier_ete.mp4",
+ "marge_fin": 0.6
+}

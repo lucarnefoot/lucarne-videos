@@ -1,0 +1,44 @@
+{
+ "titre": "LES REMONTADAS",
+ "questions": [
+  {
+   "q": [
+    "Barça 6-1 PSG (2017) :",
+    "3 buts marqués",
+    "après la 87e minute"
+   ],
+   "rappel": "3 buts en fin de match ?",
+   "rep": "VRAI",
+   "detail": [
+    "Neymar 88e et 90+1e",
+    "Sergi Roberto à la 95e"
+   ]
+  },
+  {
+   "q": [
+    "Liverpool 4-0 Barça (2019)",
+    "sans Salah",
+    "ni Firmino"
+   ],
+   "rappel": "Sans ses deux stars ?",
+   "rep": "VRAI",
+   "detail": [
+    "Origi et Wijnaldum",
+    "doublé chacun"
+   ]
+  },
+  {
+   "q": [
+    "Istanbul 2005 : Liverpool",
+    "revient de 0-3",
+    "en 15 minutes"
+   ],
+   "rappel": "En 15 minutes ?",
+   "rep": "FAUX",
+   "detail": [
+    "En 6 minutes seulement",
+    "54e, 56e et 60e"
+   ]
+  }
+ ]
+}

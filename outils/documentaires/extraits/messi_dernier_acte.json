@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/messi/lucarne_doc_messi.mp4",
+ "segments": [
+  [
+   419.5,
+   481.6
+  ]
+ ],
+ "texte": "En 2023, il reçoit un huitième Ballon d'Or. Personne n'en a jamais gagné autant.\nIl rejoint l'Inter Miami, aux États-Unis. Et le club, qui n'avait jamais rien gagné, soulève très vite son premier trophée. En décembre 2025, Miami est champion de MLS.\nAvec l'Argentine, il gagne encore une Copa América, en 2024.\nEt en 2026, il dispute sa sixième Coupe du monde. Un record… qu'il partage avec un certain Cristiano Ronaldo.\nTriplé contre l'Algérie. Doublé contre l'Autriche. Il dépasse Miroslav Klose et devient le meilleur buteur de toute l'histoire de la Coupe du monde.\nL'Argentine va jusqu'en finale. Le 19 juillet 2026, près de New York, face à l'Espagne.\n[softly] Zéro à zéro après quatre-vingt-dix minutes. Puis, en prolongation, Ferran Torres marque. Un à zéro.\nCette fois, le conte de fées ne se termine pas bien.\nLe 31 août, Messi annonce sa retraite internationale. Le 6 octobre 2026, à Buenos Aires, il joue son dernier match avec l'Argentine. Cent vingt-six buts. Le record de son pays.",
+ "choc": [
+  "8 BALLONS",
+  "D'OR"
+ ],
+ "accroche": [
+  "Lionel Messi, 2023-2026",
+  "LE DERNIER ACTE",
+  "de la légende"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s6/lucarne_extrait_messi_dernier_acte.mp4",
+ "marge_fin": 0.6
+}

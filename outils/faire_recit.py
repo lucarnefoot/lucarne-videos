@@ -139,6 +139,22 @@ def frame(n):
         d.text(((WW - tw) / 2, 640), g, font=F(s), fill=Y, stroke_width=8, stroke_fill=(0, 0, 0))
         p = fin["petit"]; tw = d.textlength(p, font=F(44))
         d.text(((WW - tw) / 2, 820), p, font=F(44), fill=W, stroke_width=4, stroke_fill=(0, 0, 0))
+    ouv = cfg.get("ouverture")
+    if ouv and t < 2.0:
+        # visuel fort des 2 premieres secondes (sert aussi d'image auto YouTube)
+        lay = Image.new("RGBA", im.size, (0, 0, 0, 110)); im = im.convert("RGBA"); im.alpha_composite(lay); im = im.convert("RGB")
+        d = ImageDraw.Draw(im); yv = 520
+        for k, ligne in enumerate(ouv["gros"]):
+            s = 150 if k == 0 else 110
+            while d.textlength(ligne, font=F(s)) > WW - 80: s -= 6
+            tw = d.textlength(ligne, font=F(s))
+            d.text(((WW - tw) / 2, yv), ligne, font=F(s), fill=Y if k == 0 else W, stroke_width=10, stroke_fill=(0, 0, 0))
+            yv += s + 30
+        if ouv.get("petit"):
+            p = ouv["petit"]; ps = 54
+            while d.textlength(p, font=F(ps)) > WW - 80: ps -= 4
+            tw = d.textlength(p, font=F(ps))
+            d.text(((WW - tw) / 2, yv + 10), p, font=F(ps), fill=W, stroke_width=5, stroke_fill=(0, 0, 0))
     draw_caption(im, t)
     # crédit photo (licences libres type CC BY / CC BY-SA : obligatoire quand la photo est à l'écran)
     cr = cfg.get("credits", {}).get(plans[i][1])

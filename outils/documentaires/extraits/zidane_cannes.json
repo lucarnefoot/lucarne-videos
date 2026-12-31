@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/zidane/lucarne_doc_zidane.mp4",
+ "segments": [
+  [
+   83.0,
+   128.6
+  ]
+ ],
+ "texte": "À quatorze ans, un recruteur de l'AS Cannes le repère pendant un stage. Le club le prend.\n[softly] Alors Zinédine quitte Marseille. Il est hébergé dans une famille d'accueil. Il est timide, il parle peu, sa famille lui manque.\nSur le terrain, il est déjà différent. Mais il s'énerve vite. Un jour, un adversaire insulte sa famille. Il le frappe. Le club le punit : il doit nettoyer les vestiaires.\nLe 18 mai 1989, il joue son premier match en première division. Il a seize ans.\nDeux ans plus tard, il marque son premier but en professionnel. Le président du club lui avait promis une voiture. Il la lui offre.\nEn 1992, il part aux Girondins de Bordeaux. Avec Bixente Lizarazu et Christophe Dugarry, il emmène le club jusqu'en finale de la Coupe de l'UEFA, en 1996.",
+ "choc": [
+  "UNE VOITURE",
+  "POUR UN BUT"
+ ],
+ "accroche": [
+  "Cannes, 1986",
+  "ZIDANE, 14 ANS",
+  "loin de chez lui"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s7/lucarne_extrait_zidane_cannes.mp4",
+ "marge_fin": 0.6
+}

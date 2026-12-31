@@ -1,0 +1,42 @@
+{
+ "titre": "CE JOUR-LÀ : 18 DÉC. 2022",
+ "questions": [
+  {
+   "q": [
+    "Mbappé a marqué un triplé",
+    "en finale de la",
+    "Coupe du monde 2022"
+   ],
+   "rappel": "Triplé de Mbappé en finale ?",
+   "rep": "VRAI",
+   "detail": [
+    "Le 2e de l'histoire en finale",
+    "après Geoff Hurst en 1966"
+   ]
+  },
+  {
+   "q": [
+    "Messi a marqué",
+    "le tir au but décisif"
+   ],
+   "rappel": "Messi, dernier tir au but ?",
+   "rep": "FAUX",
+   "detail": [
+    "C'est Gonzalo Montiel",
+    "4 tirs au but à 2"
+   ]
+  },
+  {
+   "q": [
+    "Le match s'est terminé",
+    "2-2 après prolongation"
+   ],
+   "rappel": "2-2 après prolongation ?",
+   "rep": "FAUX",
+   "detail": [
+    "3-3 après prolongation",
+    "Messi 2 buts, Mbappé 3"
+   ]
+  }
+ ]
+}

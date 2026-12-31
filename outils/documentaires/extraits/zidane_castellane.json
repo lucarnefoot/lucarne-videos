@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/zidane/lucarne_doc_zidane.mp4",
+ "segments": [
+  [
+   40.0,
+   78.6
+  ]
+ ],
+ "texte": "Zinédine Zidane naît le 23 juin 1972, à Marseille. Il est le dernier de cinq enfants. Ses parents, Smaïl et Malika, sont venus de Kabylie, en Algérie.\nLa famille vit à la Castellane, une cité des quartiers nord. Le père travaille comme magasinier, souvent la nuit. Il répète une chose à ses enfants : le respect.\nEn bas des immeubles, il y a une grande place en béton. C'est là que le petit Yazid, comme on l'appelle à la maison, apprend à jouer. Il passe ses journées à faire des roulettes et des contrôles.\nSon idole, c'est Enzo Francescoli, le meneur de jeu uruguayen de l'OM.\nMais dans la cité, on apprend aussi autre chose. Quand on insulte ta famille, tu ne laisses pas passer.",
+ "choc": [
+  "LA CASTELLANE",
+  "MARSEILLE"
+ ],
+ "accroche": [
+  "Marseille, 1972",
+  "ZIDANE",
+  "avant la légende"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s7/lucarne_extrait_zidane_castellane.mp4",
+ "marge_fin": 0.6
+}

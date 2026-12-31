@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/cr7/lucarne_doc_cr7.mp4",
+ "segments": [
+  [
+   390.0,
+   439.6
+  ]
+ ],
+ "texte": "L'été 2026, il dispute sa sixième Coupe du monde. Un record.\nIl marque deux fois contre l'Ouzbékistan. Il devient le premier joueur à marquer dans six Coupes du monde différentes. Puis, en seizième de finale contre la Croatie, il égalise sur penalty. C'est son tout premier but en match à élimination directe dans une Coupe du monde.\n[nervous] En huitième de finale, à Dallas, le Portugal affronte l'Espagne. Zéro à zéro. On joue les arrêts de jeu. Quatre-vingt-onzième minute… Mikel Merino marque.\n[softly] À quarante et un ans, Cristiano Ronaldo pleure une dernière fois sur la pelouse d'une Coupe du monde.\nLe 5 novembre 2026, dans une vidéo, il annonce sa retraite internationale. Deux cent trente-quatre sélections. Cent quarante-six buts. Aucun homme n'a fait mieux.\n[pause] Mais il n'a pas arrêté le football. Il lui manque une quinzaine de buts pour atteindre un chiffre que personne n'a jamais atteint en matchs officiels : mille.",
+ "choc": [
+  "SA DERNIÈRE",
+  "COUPE DU MONDE"
+ ],
+ "accroche": [
+  "Cristiano Ronaldo, 2026",
+  "LE DERNIER MONDIAL",
+  "à 41 ans"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s6/lucarne_extrait_cr7_dernier_mondial.mp4",
+ "marge_fin": 0.6
+}

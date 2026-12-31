@@ -1,0 +1,44 @@
+{
+ "titre": "SPÉCIAL EURO",
+ "questions": [
+  {
+   "q": [
+    "Danemark 1992 :",
+    "champion d'Europe",
+    "sans s'être qualifié"
+   ],
+   "rappel": "Sans se qualifier ?",
+   "rep": "VRAI",
+   "detail": [
+    "Repêché à la place",
+    "de la Yougoslavie, exclue"
+   ]
+  },
+  {
+   "q": [
+    "Euro 1984 :",
+    "Platini marque 9 buts",
+    "en 5 matchs"
+   ],
+   "rappel": "9 buts en 5 matchs ?",
+   "rep": "VRAI",
+   "detail": [
+    "Dont 2 triplés de suite",
+    "la France gagne l'Euro"
+   ]
+  },
+  {
+   "q": [
+    "Finale de l'Euro 2016 :",
+    "Ronaldo joue",
+    "tout le match"
+   ],
+   "rappel": "Tout le match ?",
+   "rep": "FAUX",
+   "detail": [
+    "Sorti blessé en 1re période",
+    "Éder marque en prolongation"
+   ]
+  }
+ ]
+}

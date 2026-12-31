@@ -1,0 +1,11 @@
+{
+ "titre": "SÉNÉGAL 2002 · MARACANAZO 1950",
+ "questions": [
+  {"q": ["Le Sénégal a battu", "la France championne du monde", "en match d'ouverture 2002"], "rappel": "Sénégal bat la France ?", "rep": "VRAI",
+   "detail": ["1-0, Papa Bouba Diop, 30e", "Séoul, 31 mai 2002"]},
+  {"q": ["En 1950, face à l'Uruguay,", "un match nul suffisait", "au Brésil pour être champion"], "rappel": "Un nul suffisait ?", "rep": "VRAI",
+   "detail": ["Le Brésil a perdu 2-1", "devant 173 850 spectateurs"]},
+  {"q": ["Le but du titre uruguayen", "a été marqué par Schiaffino"], "rappel": "Schiaffino buteur décisif ?", "rep": "FAUX",
+   "detail": ["Schiaffino égalise (66e)", "Ghiggia marque à la 79e"]}
+ ]
+}

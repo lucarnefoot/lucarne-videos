@@ -1,0 +1,44 @@
+{
+ "titre": "SPÉCIAL CAN",
+ "questions": [
+  {
+   "q": [
+    "Samuel Eto'o est",
+    "le meilleur buteur",
+    "de l'histoire de la CAN"
+   ],
+   "rappel": "Le meilleur buteur ?",
+   "rep": "VRAI",
+   "detail": [
+    "18 buts",
+    "entre 2000 et 2010"
+   ]
+  },
+  {
+   "q": [
+    "Didier Drogba a gagné",
+    "la CAN avec",
+    "la Côte d'Ivoire"
+   ],
+   "rappel": "Drogba champion d'Afrique ?",
+   "rep": "FAUX",
+   "detail": [
+    "2 finales perdues (2006, 2012)",
+    "titres en 2015 et 2024, sans lui"
+   ]
+  },
+  {
+   "q": [
+    "1re CAN du Sénégal :",
+    "gagnée aux tirs au but",
+    "contre l'Égypte"
+   ],
+   "rappel": "Aux tirs au but ?",
+   "rep": "VRAI",
+   "detail": [
+    "Février 2022, au Cameroun",
+    "Sadio Mané tire le dernier"
+   ]
+  }
+ ]
+}

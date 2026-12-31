@@ -1,0 +1,11 @@
+{
+ "titre": "LE FOOT À NOËL",
+ "questions": [
+  {"q": ["En Angleterre,", "on jouait des matchs officiels", "le jour de Noël"], "rappel": "Du foot le 25 décembre ?", "rep": "VRAI",
+   "detail": ["Le dernier : Blackpool 4-2 Blackburn", "le 25 décembre 1965"]},
+  {"q": ["Boxing Day 1963 :", "66 buts en 10 matchs", "de première division"], "rappel": "66 buts en un jour ?", "rep": "VRAI",
+   "detail": ["Dont Fulham 10-1 Ipswich", "Record jamais battu"]},
+  {"q": ["Le Boxing Day", "doit son nom", "à la boxe"], "rappel": "Un nom venu de la boxe ?", "rep": "FAUX",
+   "detail": ["Les « Christmas boxes » :", "cadeaux offerts aux domestiques"]}
+ ]
+}

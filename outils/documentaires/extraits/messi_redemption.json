@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/messi/lucarne_doc_messi.mp4",
+ "segments": [
+  [
+   350.5,
+   413.8
+  ]
+ ],
+ "texte": "Il faudra attendre cinq ans.\nLe 10 juillet 2021, au Maracanã, le stade de sa plus grande douleur, l'Argentine bat le Brésil en finale de la Copa América. Au coup de sifflet, Messi tombe à genoux. Tous ses coéquipiers courent vers lui. Pas vers le trophée. Vers lui.\nMais un mois plus tard, le choc. Le Barça, étranglé par les dettes, ne peut plus le garder. En conférence de presse, Messi pleure. Il quitte le club de sa vie et part au Paris Saint-Germain.\nEt puis arrive le Qatar. La Coupe du monde 2022. Probablement sa dernière chance.\nPremier match : défaite contre l'Arabie saoudite. Tout le monde l'enterre.\nMais l'Argentine se relève. Match après match, il porte son équipe jusqu'en finale.\n[excited] Le 18 décembre 2022, contre la France. Il marque deux fois. Kylian Mbappé répond par un triplé. Trois partout. Les tirs au but.\n[nervous] Montiel s'avance… frappe…\n[excited] Et l'Argentine est championne du monde !\nMessi soulève enfin la coupe. Élu meilleur joueur du tournoi.\nL'enfant qui se piquait la jambe tous les soirs est sur le toit du monde.",
+ "choc": [
+  "ENFIN",
+  "CHAMPION DU MONDE"
+ ],
+ "accroche": [
+  "Lionel Messi, 2021-2022",
+  "LA RÉDEMPTION",
+  "après 4 finales perdues"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s5/lucarne_extrait_messi_redemption.mp4",
+ "marge_fin": 0.6
+}

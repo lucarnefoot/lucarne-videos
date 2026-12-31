@@ -1,0 +1,44 @@
+{
+ "titre": "SPÉCIAL PELÉ",
+ "questions": [
+  {
+   "q": [
+    "Pelé est le seul joueur",
+    "à avoir gagné",
+    "3 Coupes du monde"
+   ],
+   "rappel": "3 Coupes du monde ?",
+   "rep": "VRAI",
+   "detail": [
+    "1958, 1962 et 1970",
+    "Record jamais égalé"
+   ]
+  },
+  {
+   "q": [
+    "En 1958, à 17 ans,",
+    "il marque 2 buts",
+    "en finale"
+   ],
+   "rappel": "2 buts en finale à 17 ans ?",
+   "rep": "VRAI",
+   "detail": [
+    "Brésil 5-2 Suède",
+    "Plus jeune buteur d'une finale"
+   ]
+  },
+  {
+   "q": [
+    "Pelé a fini",
+    "sa carrière",
+    "dans un club européen"
+   ],
+   "rappel": "Une fin en Europe ?",
+   "rep": "FAUX",
+   "detail": [
+    "Au New York Cosmos",
+    "de 1975 à 1977"
+   ]
+  }
+ ]
+}

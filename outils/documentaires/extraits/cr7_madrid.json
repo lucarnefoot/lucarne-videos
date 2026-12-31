@@ -1,0 +1,22 @@
+{
+ "source": "/mnt/project-files/lucarne/documentaires/cr7/lucarne_doc_cr7.mp4",
+ "segments": [
+  [
+   209.2,
+   266.0
+  ]
+ ],
+ "texte": "En 2009, le Real Madrid l'achète pour quatre-vingt-quatorze millions d'euros. Le transfert le plus cher de l'histoire. Le 6 juillet, pour sa présentation, quatre-vingt mille personnes remplissent le stade Santiago-Bernabéu.\nMais en face, à Barcelone, il y a Lionel Messi. Et le Barça de Guardiola gagne presque tout.\nPour rattraper Messi, Ronaldo se transforme en machine. Il mange, il dort, il s'entraîne comme un athlète olympique. Il marque plus d'un but par match, saison après saison.\nEn 2012, le Real devient champion d'Espagne avec cent points. En 2013, puis en 2014, Ronaldo reprend le Ballon d'Or.\n[excited] Le 24 mai 2014, à Lisbonne, le Real gagne enfin sa dixième Ligue des champions. Ronaldo marque le dernier but et arrache son maillot.\nPuis il en gagne trois autres. En 2016, 2017 et 2018. Avec le Real, il marque quatre cent cinquante buts en quatre cent trente-huit matchs.\nIl ne lui manque plus qu'une chose. Gagner avec le Portugal.",
+ "choc": [
+  "94 MILLIONS",
+  "450 BUTS"
+ ],
+ "accroche": [
+  "Cristiano Ronaldo, 2009-2018",
+  "LA MACHINE",
+  "du Real Madrid"
+ ],
+ "choc_x": 0.0,
+ "sortie": "extraits/s5/lucarne_extrait_cr7_madrid.mp4",
+ "marge_fin": 0.6
+}
